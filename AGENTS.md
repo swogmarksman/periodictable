@@ -42,6 +42,13 @@ detailed handoff and is loaded into every session via `opencode.json`.
 - Known intentional gaps: no photos for z=87 and z=100–118 (placeholders show).
 - PLAN.md's last unchecked item is the manual browser check.
 
+## Version control
+- Git repo at project root, branch `main`, remote `origin` =
+  https://github.com/swogmarksman/periodictable
+- AUTO-SYNC: a `post-commit` hook (`.git/hooks/post-commit`) pushes every
+  commit to origin automatically. Commit with `git add -A; git commit -m "..."`.
+- Commit identity is repo-local: `swogmarksman <swogmarksman@users.noreply.github.com>`.
+
 ## Verify
 - `powershell.exe -ExecutionPolicy Bypass -File tools\audit.ps1`
 - Open `www/index.html` in a browser for the manual check.
