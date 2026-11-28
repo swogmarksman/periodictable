@@ -1,0 +1,10 @@
+/* Periodic Table data — elements 87-92 (of 118), francium through uranium */
+window.ELEMENTS = window.ELEMENTS || [];
+window.ELEMENTS.push(
+{z:87,sym:"Fr",name:"Francium",cat:"alkali",group:1,period:7,block:"s",phase:"solid",mass:223,melt:27,boil:677,dens:1.87,ion:392.8,eneg:0.70,radius:260,cov:null,config:"[Rn] 7s1",shells:[2,8,18,32,18,8,1],disc:1939,fact:"Extremely rare and short-lived; the most electropositive (least electronegative) element."},
+{z:88,sym:"Ra",name:"Radium",cat:"alkaline",group:2,period:7,block:"s",phase:"solid",mass:226,melt:700,boil:1737,dens:5.5,ion:509.3,eneg:0.90,radius:215,cov:null,config:"[Rn] 7s2",shells:[2,8,18,32,18,8,2],disc:1898,fact:"Was painted on watch dials so they'd glow — a deadly practice; famous from Marie Curie's work."},
+{z:89,sym:"Ac",name:"Actinium",cat:"actinide",group:3,period:7,block:"d",phase:"solid",mass:227,melt:1050,boil:3200,dens:10.07,ion:499.0,eneg:1.10,radius:195,cov:null,config:"[Rn] 6d1 7s2",shells:[2,8,18,32,18,9,2],disc:1899,fact:"Glows a faint blue in the dark; part of the uranium decay chain and used in radiation therapy."},
+{z:90,sym:"Th",name:"Thorium",cat:"actinide",group:null,period:7,block:"f",phase:"solid",mass:232.04,melt:1750,boil:3789,dens:11.72,ion:586.5,eneg:1.30,radius:180,cov:null,config:"[Rn] 6d2 7s2",shells:[2,8,18,32,18,10,2],disc:1828,fact:"A proposed nuclear fuel of the future — thorium reactors — named for Thor."},
+{z:91,sym:"Pa",name:"Protactinium",cat:"actinide",group:null,period:7,block:"f",phase:"solid",mass:231.04,melt:1572,boil:3850,dens:15.37,ion:568.5,eneg:1.50,radius:180,cov:null,config:"[Rn] 5f2 6d1 7s2",shells:[2,8,18,32,20,9,2],disc:1913,fact:"One of the rarest and most expensive naturally occurring elements; hard and toxic."},
+{z:92,sym:"U",name:"Uranium",cat:"actinide",group:null,period:7,block:"f",phase:"solid",mass:238.03,melt:1132.2,boil:4131,dens:19.05,ion:597.6,eneg:1.38,radius:135,cov:130,config:"[Rn] 5f3 6d1 7s2",shells:[2,8,18,32,21,9,2],disc:1789,fact:"Fuels nuclear power plants; the heaviest element found in useful quantities in the crust."}
+);

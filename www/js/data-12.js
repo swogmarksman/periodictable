@@ -1,0 +1,10 @@
+/* Periodic Table data — elements 113-118 (of 118), completing period 7 */
+window.ELEMENTS = window.ELEMENTS || [];
+window.ELEMENTS.push(
+{z:113,sym:"Nh",name:"Nihonium",cat:"post-transition",group:13,period:7,block:"p",phase:"solid",mass:286,melt:null,boil:null,dens:null,ion:null,eneg:null,radius:null,cov:null,config:"[Rn] 5f14 6d10 7s2 7p1",shells:[2,8,18,32,32,18,3],disc:2004,fact:"First element discovered in Asia (Japan); 'Nihonium' means Japan in Japanese."},
+{z:114,sym:"Fl",name:"Flerovium",cat:"post-transition",group:14,period:7,block:"p",phase:"solid",mass:289,melt:null,boil:null,dens:null,ion:null,eneg:null,radius:null,cov:null,config:"[Rn] 5f14 6d10 7s2 7p2",shells:[2,8,18,32,32,18,4],disc:1998,fact:"Named for the Flerov Laboratory in Moscow; may behave more like a noble gas than a metal."},
+{z:115,sym:"Mc",name:"Moscovium",cat:"post-transition",group:15,period:7,block:"p",phase:"solid",mass:290,melt:null,boil:null,dens:null,ion:null,eneg:null,radius:null,cov:null,config:"[Rn] 5f14 6d10 7s2 7p3",shells:[2,8,18,32,32,18,5],disc:2003,fact:"Named for the Moscow region; only a few atoms have ever been made."},
+{z:116,sym:"Lv",name:"Livermorium",cat:"post-transition",group:16,period:7,block:"p",phase:"solid",mass:293,melt:null,boil:null,dens:null,ion:null,eneg:null,radius:null,cov:null,config:"[Rn] 5f14 6d10 7s2 7p4",shells:[2,8,18,32,32,18,6],disc:2000,fact:"Named after the Lawrence Livermore National Laboratory in California."},
+{z:117,sym:"Ts",name:"Tennessine",cat:"halogen",group:17,period:7,block:"p",phase:"solid",mass:294,melt:null,boil:null,dens:null,ion:null,eneg:null,radius:null,cov:null,config:"[Rn] 5f14 6d10 7s2 7p5",shells:[2,8,18,32,32,18,7],disc:2010,fact:"The newest element; a synthetic halogen, and the first of period 7's p-block."},
+{z:118,sym:"Og",name:"Oganesson",cat:"noble",group:18,period:7,block:"p",phase:"solid",mass:294,melt:null,boil:null,dens:null,ion:null,eneg:null,radius:null,cov:null,config:"[Rn] 5f14 6d10 7s2 7p6",shells:[2,8,18,32,32,18,8],disc:2002,fact:"Named for Yuri Oganessian; the heaviest known element — each atom vanishes in milliseconds."}
+);

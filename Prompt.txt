@@ -1,0 +1,3 @@
+Load project: D:\AI\Claude-FPT
+Change the site name to "Interactive Periodic Table".
+Optimise the site for SSO, keywords like "Periodic Table", "Interactive Periodic Table" and "Fun Periodic Table".
